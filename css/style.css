@@ -1,0 +1,205 @@
+@import url("https://fonts.googleapis.com/css2?family=Kiwi+Maru&display=swap");
+header {
+  width: 1600px;
+  height: 150px;
+}
+header .head-sec1 {
+  height: 100px;
+  display: flex;
+  justify-content: space-around;
+}
+header .head-sec1 .text {
+  display: flex;
+  size: 16px;
+  width: 25px;
+  height: 21px;
+  color: #736A6A;
+  margin-top: 41px;
+}
+header .head-sec1 .text .text1 {
+  width: 39.99px;
+  height: 21px;
+  color: #121212;
+}
+header .head-sec1 .text .text2 {
+  margin-left: 20px;
+}
+header .head-sec1 .text .text3 {
+  margin-left: 20px;
+  width: 35.99px;
+  height: 21px;
+  color: #736A6A;
+  border-bottom: 2px solid #A9A0A0;
+}
+header .head-sec1 h1 {
+  margin-top: 41px;
+}
+header .head-sec1 .images {
+  margin-top: 41px;
+}
+header .head-sec2 {
+  display: flex;
+  background-color: #121212;
+}
+header .head-sec2 p {
+  color: #F5F5F5;
+  size: 16px;
+  text-align: center;
+  margin-left: 90px;
+}
+header .head-sec2 .p {
+  margin-left: 150.03px;
+}
+
+.sec1 {
+  width: 1600px;
+  height: 850px;
+  background-image: url(../images/Rectangle\ 31.png);
+}
+.sec1 .sec1-text {
+  text-align: center;
+  color: #F5F5F5;
+}
+
+.sec2 {
+  width: 1450px;
+  height: 120px;
+  margin-left: 75px;
+  margin-top: 50px;
+  display: flex;
+}
+.sec2 img {
+  margin-left: 100px;
+  width: 145.6px;
+  height: 100px;
+}
+
+.sec3 {
+  width: 1450px;
+  height: 401px;
+}
+.sec3 .sec3-grid {
+  display: grid;
+  margin-left: 150px;
+  grid-template-columns: repeat(4, 380px);
+}
+.sec3 .sec3-grid .a {
+  width: 310px;
+  height: 400px;
+  background-image: url(../images/Rectangle\ 38.png);
+}
+.sec3 .sec3-grid .a h2 {
+  color: #F5F5F5;
+  margin-left: 20px;
+}
+.sec3 .sec3-grid .a p {
+  margin-left: 20px;
+  margin-top: 320px;
+  text-decoration: underline;
+  color: #F5F5F5;
+}
+.sec3 .sec3-grid .b {
+  width: 310px;
+  height: 400px;
+  background-image: url(../images/Rectangle\ 39.png);
+}
+.sec3 .sec3-grid .b h2 {
+  color: #F5F5F5;
+  margin-left: 20px;
+}
+.sec3 .sec3-grid .b p {
+  margin-left: 20px;
+  margin-top: 320px;
+  text-decoration: underline;
+  color: #F5F5F5;
+}
+.sec3 .sec3-grid .c {
+  width: 310px;
+  height: 400px;
+  background-image: url(../images/Rectangle\ 40.png);
+}
+.sec3 .sec3-grid .c h2 {
+  color: #F5F5F5;
+  margin-left: 20px;
+}
+.sec3 .sec3-grid .c p {
+  margin-left: 20px;
+  margin-top: 320px;
+  text-decoration: underline;
+  color: #F5F5F5;
+}
+.sec3 .sec3-grid .d {
+  width: 310px;
+  height: 400px;
+  background-image: url(../images/Rectangle\ 41.png);
+}
+.sec3 .sec3-grid .d h2 {
+  color: #F5F5F5;
+  margin-left: 20px;
+}
+.sec3 .sec3-grid .d p {
+  margin-left: 20px;
+  margin-top: 320px;
+  text-decoration: underline;
+  color: #F5F5F5;
+}
+
+.sec4 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100px;
+  margin-top: 50px;
+}
+.sec4 p {
+  display: inline-block;
+  color: #736A6A;
+  size: 20px;
+  margin-left: 50px;
+}
+.sec4 .sec4-p {
+  color: #000;
+  text-decoration: underline;
+}
+
+.sec5 {
+  width: 1450px;
+  margin-top: 50px;
+  height: 483px;
+}
+.sec5 .sec5-grid {
+  display: grid;
+  margin-left: 150px;
+  grid-template-columns: repeat(4, 380px);
+}
+.sec5 .sec5-grid p {
+  color: #121212;
+  size: 16px;
+}
+.sec5 .sec5-grid h5 {
+  color: #121212;
+  size: 20px;
+  margin-left: 200px;
+}
+
+footer {
+  background-color: #DED9D9;
+  width: 1600px;
+  height: 249px;
+  margin-top: 100px;
+}
+footer .foot-grid {
+  display: grid;
+  margin-left: 150px;
+  grid-template-columns: repeat(5, 304px);
+}
+footer .foot-grid .cool {
+  color: #121212;
+  width: 110px;
+  height: 54px;
+  margin-left: 100px;
+  margin-top: 100px;
+}
+footer .foot-grid h3 {
+  color: #121212;
+}

@@ -1,0 +1,13 @@
+@mixin sec1($var1,$var2){
+    width: $var1;
+    height: $var2;
+}
+.sec1{
+    @include sec1(1600px,850px);
+    background-image: url(../images/Rectangle\ 31.png);
+    .sec1-text{
+        text-align: center;
+        color: #F5F5F5;
+
+    }
+}

@@ -1,0 +1,21 @@
+.sec4 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    margin-top: 50px;
+
+    p {
+        display: inline-block;
+        color: #736A6A;
+        size: 20px;
+        margin-left: 50px;
+
+    }
+
+    .sec4-p {
+        color: #000;
+        text-decoration: underline;
+
+    }
+}

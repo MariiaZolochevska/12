@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Kiwi+Maru&display=swap');
+
+@mixin font($var1, $var2, $var3, ) {
+    width: $var1;
+    height: $var2;
+    color: $var3;
+}
+
+header {
+    width: 1600px;
+    height: 150px;
+
+    .head-sec1 {
+        height: 100px;
+        display: flex;
+        justify-content: space-around;
+
+        .text {
+            display: flex;
+            size: 16px;
+            @include font(25px, 21px, #736A6A);
+            margin-top: 41px;
+            // margin-left: 50.03px;
+
+            .text1 {
+                @include font(39.99px, 21px, #121212);
+            }
+
+            .text2 {
+                margin-left: 20px;
+            }
+
+            .text3 {
+                margin-left: 20px;
+                @include font(35.99px, 21px, #736A6A);
+                border-bottom: 2px solid #A9A0A0;
+            }
+        }
+
+        h1 {
+            margin-top: 41px;
+
+        }
+
+        .images {
+            margin-top: 41px;
+        }
+    }
+
+    .head-sec2 {
+        display: flex;
+        background-color: #121212;
+
+        p {
+            color: #F5F5F5;
+            size: 16px;
+            text-align: center;
+            margin-left: 90px;
+        }
+
+        .p {
+            margin-left: 150.03px;
+        }
+    }
+}

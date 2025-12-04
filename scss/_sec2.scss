@@ -1,0 +1,14 @@
+@mixin sec2($var1,$var2){
+    width: $var1;
+    height: $var2;
+}
+.sec2{
+    @include sec2(1450px,120px);
+    margin-left: 75px;
+    margin-top: 50px;
+    display: flex;
+    img{
+        margin-left: 100px;
+        @include sec2(145.6px,100px);
+    }
+}

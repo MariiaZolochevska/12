@@ -1,0 +1,19 @@
+.sec5 {
+    width: 1450px;
+    margin-top: 50px;
+    height: 483px;
+    .sec5-grid {
+        display: grid;
+        margin-left: 150px;
+        grid-template-columns: repeat(4, 380px);
+        p{
+            color: #121212;
+            size: 16px;
+        }
+        h5{
+            color: #121212;
+            size: 20px;
+            margin-left: 200px;
+        }
+    }
+}
